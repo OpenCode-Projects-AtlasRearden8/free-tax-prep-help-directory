@@ -1,0 +1,124 @@
+{
+  "title": "Printable tax-prep document checklist",
+  "subtitle": "Gather what applies to you. You do not need every item.",
+  "intro": "Use this checklist before a VITA, TCE, AARP Tax-Aide, or free community tax appointment. Put originals in one folder, make a copy of anything you cannot leave behind, and bring both spouses if you are filing jointly.",
+  "sections": [
+    {
+      "title": "1. Identity and household",
+      "items": [
+        "Photo ID for you and your spouse, if filing jointly",
+        "Social Security card or ITIN notice CP-01A for every person on the return",
+        "Birth dates for you, your spouse, and every dependent",
+        "Prior-year federal and state tax returns, if you have them",
+        "Identity Protection PIN (IP PIN) letter from the IRS, if issued",
+        "Marriage, divorce, adoption, or dependency documents if your household changed",
+        "Form 8332 or a written release if you are claiming a child who lived with the other parent",
+        "Immigration or visa documents if you are filing with an ITIN or nonresident status"
+      ]
+    },
+    {
+      "title": "2. Income",
+      "items": [
+        "W-2 from every employer, including part-time and seasonal jobs",
+        "1099-NEC or 1099-MISC for freelance, contract, or gig work",
+        "1099-INT, 1099-DIV, or brokerage statements for interest and dividends",
+        "1099-B or consolidated brokerage statement for stock, bond, or crypto sales",
+        "1099-R for pensions, annuities, or retirement withdrawals",
+        "SSA-1099 for Social Security benefits",
+        "RRB-1099 for Railroad Retirement benefits",
+        "1099-G for unemployment, state tax refunds, or taxable grants",
+        "W-2G for gambling or lottery winnings",
+        "Records of cash, Venmo, PayPal, or other untracked income",
+        "Rental income and expense records",
+        "Foreign income and foreign tax statements",
+        "K-1 forms from partnerships, S corporations, or trusts"
+      ]
+    },
+    {
+      "title": "3. Credits and deductions",
+      "items": [
+        "Child-care provider name, address, amount paid, and tax ID number",
+        "Form 1098-T for tuition and education expenses",
+        "Form 1098-E for student-loan interest",
+        "Form 1098 for mortgage interest",
+        "Property-tax bill and records of state or local income tax paid",
+        "Charitable donation receipts, including cash and noncash gifts",
+        "Medical and dental expense receipts",
+        "Retirement contribution records, such as a 5498 or payroll statement",
+        "HSA contribution and distribution forms 5498-SA and 1099-SA",
+        "Records of estimated tax payments, including federal and Indiana",
+        "Receipts for energy-efficient home improvements",
+        "Adoption expense records",
+        "Educator expense receipts"
+      ]
+    },
+    {
+      "title": "4. Health coverage",
+      "items": [
+        "Form 1095-A if anyone in the household had Marketplace coverage",
+        "Form 1095-B or 1095-C if you had employer or other coverage",
+        "Records of advance premium tax credit payments",
+        "Health Insurance Exemption Certificate, if you received one",
+        "Form 8962 information if you are reconciling Marketplace credits"
+      ]
+    },
+    {
+      "title": "5. Self-employment and gig work",
+      "items": [
+        "Business income summary or platform 1099-K, 1099-NEC, or 1099-MISC",
+        "Business expense receipts, including mileage and home-office records",
+        "Estimated tax payment records",
+        "Business license, EIN, or LLC documents if you have them",
+        "Prior-year business return or Schedule C",
+        "Inventory and cost-of-goods-sold records",
+        "1099-K from payment apps or online marketplaces"
+      ]
+    },
+    {
+      "title": "6. Banking and signatures",
+      "items": [
+        "Voided check or a bank statement showing routing and account numbers",
+        "Savings account information if you want a split refund",
+        "Your spouse present for a joint return, unless the site allows remote signatures",
+        "Power of attorney or Form 2848 if someone else will sign for you",
+        "A phone number and email address where the site can reach you"
+      ]
+    },
+    {
+      "title": "7. Indiana-specific items",
+      "items": [
+        "Indiana county of residence on December 31",
+        "Indiana withholding amounts from W-2s and 1099s",
+        "Prior-year Indiana return",
+        "Indiana estimated tax payment records",
+        "Indiana 529 or CollegeChoice 529 contribution records, if applicable",
+        "Indiana property-tax records for the home you own",
+        "Indiana county income tax information if you lived or worked in more than one county"
+      ]
+    },
+    {
+      "title": "8. Before you leave the house",
+      "items": [
+        "Call or check the site's hours and appointment rules",
+        "Confirm the site handles your return type",
+        "Ask whether language help is available",
+        "Put everything in one folder or envelope",
+        "Bring originals, not only photos, unless the site says otherwise",
+        "Arrive early and expect a quality-review step",
+        "Keep a copy of everything you hand over"
+      ]
+    },
+    {
+      "title": "9. After your appointment",
+      "items": [
+        "Save a copy of the filed federal and state returns",
+        "Write down the preparer's name and site, if you used one",
+        "Track the refund using the IRS Where's My Refund tool",
+        "Watch for IRS or Indiana letters and respond on time",
+        "Store the checklist and receipts with next year's tax folder",
+        "Mark your calendar to recheck income limits before next season"
+      ]
+    }
+  ],
+  "footer": "This checklist is educational and not tax advice. Program rules change every year. Confirm what to bring with the specific site before your appointment."
+}
