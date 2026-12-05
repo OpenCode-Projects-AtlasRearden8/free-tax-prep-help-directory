@@ -140,6 +140,7 @@ function renderIndex(data) {
       <nav aria-label="Main navigation">
         <a href="#directory">Find help</a>
         <a href="checklist.html">Printable checklist</a>
+        <a href="docs/state-free-file-programs.md">Other states</a>
         <a href="#guides">Guides</a>
       </nav>
     </div>
@@ -170,13 +171,18 @@ function renderIndex(data) {
       </div>
     </section>
 
+    <section class="wrap season-banner" aria-labelledby="season-status">
+      <p class="eyebrow">Season status</p>
+      <p id="season-status">${escapeHtml(meta.seasonStatus)}</p>
+    </section>
+
     <section class="wrap section" id="directory">
       <div class="section-heading">
         <div>
           <p class="eyebrow">The directory</p>
           <h2>${resources.length} free options, checked and explained</h2>
         </div>
-        <p class="section-note">Each entry lists income limits, eligibility, languages, and what to bring. Income limits are for the 2026 filing season unless the entry says otherwise.</p>
+        <p class="section-note">Each entry lists income limits, eligibility, languages, and what to bring. Limits reflect the most recent published season unless the entry says otherwise.</p>
       </div>
 
       <div class="toolbar" role="search" aria-label="Filter the directory">
@@ -233,7 +239,7 @@ ${cards}
         <a class="guide-card" href="docs/federal-free-file.md">
           <span class="guide-tag">Federal</span>
           <h3>IRS Free File, explained</h3>
-          <p>Who qualifies, how the $89,000 cap works, what the partners do not tell you, and when Fillable Forms is the better door.</p>
+          <p>Who qualifies, how the $89,000 and $95,000 figures differ, what the partners do not tell you, and when Fillable Forms is the better door.</p>
         </a>
         <a class="guide-card" href="docs/vita-and-tax-aide.md">
           <span class="guide-tag">In person</span>
@@ -244,6 +250,11 @@ ${cards}
           <span class="guide-tag">Indiana</span>
           <h3>Indiana free tax help</h3>
           <p>INfreefile, Purdue Extension VITA, CoAction, United Way sites, and the Low Income Taxpayer Clinic.</p>
+        </a>
+        <a class="guide-card" href="docs/state-free-file-programs.md">
+          <span class="guide-tag">Other states</span>
+          <h3>State free-file programs</h3>
+          <p>How to find your state revenue department's free-file page, which states sponsor programs, and what to check before you start.</p>
         </a>
         <a class="guide-card" href="docs/document-checklist.md">
           <span class="guide-tag">Checklist</span>
@@ -320,6 +331,8 @@ Last reviewed: ${meta.lastReviewed}.
 
 ${meta.reviewNote}
 
+**Season status:** ${meta.seasonStatus}
+
 ${meta.disclaimer}
 
 ## Quick comparison
@@ -336,6 +349,7 @@ ${entries}
 - [IRS Free File, explained](docs/federal-free-file.md)
 - [VITA, TCE, and AARP Tax-Aide](docs/vita-and-tax-aide.md)
 - [Indiana free tax help](docs/indiana-free-tax-help.md)
+- [State free-file programs outside Indiana](docs/state-free-file-programs.md)
 - [Documents to bring](docs/document-checklist.md)
 - [Stale-link maintenance](docs/stale-link-maintenance.md)
 

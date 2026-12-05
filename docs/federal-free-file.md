@@ -2,9 +2,15 @@
 
 IRS Free File is the simplest free-filing door for a lot of households, but the name causes more confusion than it should. It is not one piece of software. It is a partnership between the IRS and several private tax-software companies. Each company offers its own free product, with its own rules, and the IRS acts as the front door.
 
-The short version: if your adjusted gross income (AGI) was $89,000 or less in 2025, you can use guided Free File software for the 2026 filing season at no cost. You must start at [IRS.gov/freefile](https://www.irs.gov/freefile), not at a company's home page. If your income was higher, you can still use Free File Fillable Forms, which are free electronic federal forms with no income limit, but they do not hold your hand.
+The short version: for the 2026 filing season, the guided-software cap was $89,000 of adjusted gross income (AGI) based on 2025 returns. The program is now closed and reopens in January 2027. The IRS Free File page currently posts a $95,000 AGI figure, but as of December 4, 2026, it has not tied that figure to a tax year. You must start at [IRS.gov/freefile](https://www.irs.gov/freefile), not at a company's home page. When the season opens, filers above the cap can still use Free File Fillable Forms, which are free electronic federal forms with no income limit, but they do not hold your hand.
 
 This guide explains who qualifies, how to avoid the most common trap, and when a different free option is a better fit. For the full list of programs, go back to [the directory](../index.html#directory). For the documents to gather, use the [printable checklist](../checklist.html).
+
+## Season status on December 4, 2026
+
+IRS Free File is closed for the 2026 season. The IRS says to check back in January 2027. The current IRS landing page shows $95,000 for guided software, while the 2026 season used $89,000. The IRS has not published a 2027 news release that ties $95,000 to tax year 2026 returns.
+
+That means you should treat $95,000 as the number the IRS currently posts, not as a confirmed 2027 rule. When the 2027 season opens, check the official page, the partner list, and each partner's own eligibility rules before you start. The same advice applies to state returns: a partner that offered a free Indiana return last year may not offer it this year.
 
 ## What "free" actually means
 
@@ -14,21 +20,23 @@ The second trap is marketing. Search results are full of pages that look like Fr
 
 A simple test: if a site asks for a credit card before you can file, stop and go back to [IRS.gov/freefile](https://www.irs.gov/freefile). Free File may ask for an account, an email address, or identity-verification information, but the free offer should not require payment upfront.
 
-## Who qualifies for the 2026 filing season
+## Who qualified for the 2026 filing season
 
-The overall income cap for guided Free File is based on your 2025 AGI. For the 2026 filing season, the IRS set that cap at $89,000 or less. That is a large increase from earlier years, and it covers many working families, gig workers, and retirees.
+The overall income cap for guided Free File is based on your prior-year AGI. For the 2026 filing season, the IRS set that cap at $89,000 or less based on 2025 returns. That was a large increase from earlier years, and it covered many working families, gig workers, and retirees.
+
+For the upcoming 2027 season, the IRS page currently displays $95,000 or less for guided software. The IRS has not yet published a release that ties that number to 2026 returns. Until it does, use $95,000 as a planning figure and confirm the actual limit when the program opens.
 
 The overall cap is only the first test. Each partner can add its own rules. A partner might:
 
 - Limit its free product to a certain age range
-- Require Indiana residency, or exclude certain states
+- Require residency in a particular state, or exclude certain states
 - Offer the free version only to active-duty military members
-- Set a lower AGI limit than $89,000
+- Set a lower AGI limit than the program cap
 - Limit which schedules or credits it supports
 
 The IRS says at least one partner must serve filers under the overall cap, so you should be able to find a free federal option even if one company turns you down. The practical advice is to compare two or three partners before you start entering data. The IRS Free File page has a help tool that asks a few questions and narrows the list.
 
-People above $89,000 are not out of luck. They can use Free File Fillable Forms at any income level. They can also use other free self-filing products, such as MyFreeTaxes or Cash App Taxes, if those products support their situation. The [Indiana guide](indiana-free-tax-help.md) covers the state-specific side.
+People above the cap are not out of luck. They can use Free File Fillable Forms at any income level. They can also use other free self-filing products, such as MyFreeTaxes or Cash App Taxes, if those products support their situation. The [Indiana guide](indiana-free-tax-help.md) covers the state-specific side, and the [state free-file guide](state-free-file-programs.md) explains how to find your own state's program.
 
 ## How to start without wasting an hour
 
@@ -110,9 +118,10 @@ The [printable checklist](../checklist.html) organizes these by category, and th
 You still have free options:
 
 - **Free File Fillable Forms** for federal returns at any income.
-- **MyFreeTaxes** for self-filing under $89,000, or full-service help under $69,000.
+- **MyFreeTaxes** for self-filing under the current limit (it was $89,000 for the 2026 season), or full-service help under $69,000.
 - **Cash App Taxes** for free federal and one state return, with no income limit, if your situation is supported.
 - **Indiana INfreefile** for Indiana residents who meet a vendor's rules.
+- **Your state revenue department** for a state-sponsored free-file page. The [state free-file guide](state-free-file-programs.md) explains how to find it.
 - **A paid preparer** if your return is complex, but ask for a written estimate first.
 
 Do not assume a paid preparer is more accurate. Free File software and VITA volunteers use the same tax law. The difference is the level of human help and the complexity of your return.
@@ -123,6 +132,6 @@ Federal Free File does not automatically file your Indiana return. Some partners
 
 ## Keeping this page honest
 
-Free File rules change every year. The $89,000 figure is for the 2026 filing season and is based on 2025 AGI. Before you file, open [IRS.gov/freefile](https://www.irs.gov/freefile) and confirm the current cap. If a link on this page is broken, use the [stale-link maintenance checklist](stale-link-maintenance.md) and update the data file described in the [README](../README.md).
+Free File rules change every year. The $89,000 figure is for the 2026 filing season and is based on 2025 AGI. The IRS page currently posts $95,000 for the upcoming season but has not tied that figure to a tax year. Before you file, open [IRS.gov/freefile](https://www.irs.gov/freefile) and confirm the current cap and partner list. If a link on this page is broken, use the [stale-link maintenance checklist](stale-link-maintenance.md) and update the data file described in the [README](../README.md).
 
 This guide is educational, not tax advice. It was last reviewed on 2026-12-04.

@@ -4,7 +4,9 @@ Genuinely free tax help, without the runaround.
 
 Last reviewed: 2026-12-04.
 
-Figures and links reflect the 2026 filing season (tax year 2025 returns). Income limits and program details change every year. Check the official page before you rely on a number.
+The 2026 filing season has closed; the next season opens in late January 2027. Figures below reflect the most recent published season unless an entry says otherwise.
+
+**Season status:** IRS Free File and Free File Fillable Forms are closed for the 2026 season and reopen in January 2027. The IRS currently posts a $95,000 AGI figure for guided software, but as of December 4, 2026, it has not tied that figure to a tax year; the 2026 season used $89,000. Verify the limit and partner list when the 2027 season opens.
 
 This is an independent educational directory, not tax advice and not an IRS publication. Asdale Dynamics, LLC is not affiliated with the IRS, AARP, United Way, Purdue Extension, CoAction, Indiana Legal Services, or any tax software company. Confirm eligibility with the program before you file.
 
@@ -12,16 +14,16 @@ This is an independent educational directory, not tax advice and not an IRS publ
 
 | Program | Type | Income limit | Languages |
 | --- | --- | --- | --- |
-| [IRS Free File](https://www.irs.gov/freefile) | Federal self-filing | Guided software: adjusted gross income (AGI) of $89,000 or less in 2025 for the 2026 filing season. Free File Fillable Forms have no income limit. | English. Some partners offer Spanish; ezTaxReturn.com was listed for English and Spanish in 2026. Language options vary by partner. |
+| [IRS Free File](https://www.irs.gov/freefile) | Federal self-filing | 2026 season: adjusted gross income (AGI) of $89,000 or less in 2025. The IRS Free File page now posts $95,000 for guided software, but as of 2026-12-04 it does not say which tax year that figure covers. The program is closed until January 2027; verify the 2027 limit when it opens. Free File Fillable Forms has no income limit. | English. Some partners offer Spanish; ezTaxReturn.com was listed for English and Spanish in 2026. Language options vary by partner. |
 | [IRS Free File Fillable Forms](https://www.irs.gov/e-file-providers/free-file-fillable-forms) | Federal self-filing | No income limit. Available to any taxpayer comfortable preparing a return from IRS instructions. | English. IRS instructions and forms are not a guided interview. |
 | [IRS Volunteer Income Tax Assistance (VITA)](https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers) | Free in-person help | The IRS does not set one binding program-wide limit. Its current guideline is generally about $70,244 or less, and individual VITA sites may set their own limits. People with disabilities and limited-English-speaking taxpayers may qualify outside the income guideline. | English plus languages that vary by site. Limited-English-speaking taxpayers are explicitly eligible. Ask the locator or site about Spanish, Korean, Chinese, Vietnamese, or interpreter support. |
 | [Tax Counseling for the Elderly (TCE)](https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers) | Free in-person help | No single published national income cutoff. Local TCE sites set their own limits and scope, with a focus on taxpayers 60 and older. | English plus local language support that varies by site. Call the locator and ask about interpreter or bilingual volunteers. |
 | [AARP Foundation Tax-Aide](https://taxaide.aarpfoundation.org/) | Free in-person help | No published program-wide income limit. The program focuses on low- and moderate-income taxpayers, especially people 50 and older, and sites may limit the kinds of returns they can prepare. | English and Spanish materials are available, including a Spanish intake booklet. Other languages vary by site; call the locator and ask. |
-| [Indiana INfreefile](https://www.in.gov/dor/i-am-a/individual/infreefile/) | Indiana state | Vendor-specific. For the 2026 season, listed offers ranged from about $18,100 to $89,000 AGI, with some age, EITC, and active-duty military exceptions. Check each vendor's exact rule on the DOR page. | English on the DOR page. Language options vary by vendor; check before you start. |
-| [Purdue Extension VITA (Marion County and statewide sites)](https://extension.purdue.edu/vita/index.html) | Indiana state | Marion County: household income of $67,000 or less, or a disability, or limited English. Other Indiana counties and sites may use different limits; check the site list. | English. Ask the specific site about Spanish or other language support before booking. |
-| [CoAction VITA (Northwest Indiana)](https://coaction.care/tax/) | Indiana state | Household income of $68,675 or less. Seniors, people with disabilities, and limited-English speakers are also served. | English. Ask about interpreter or bilingual volunteer availability when you call. |
-| [United Way of South Central Indiana Free Community Tax Service](https://www.unitedwaysci.org/FreeTaxes) | Indiana state | VITA guidelines apply; the local page asks filers to call to confirm eligibility. The IRS general VITA guideline is about $70,244 or less, but local sites set their own limits. | English. Ask about interpreter support when you call. |
-| [MyFreeTaxes by United Way](https://myfreetaxes.com/) | DIY self-filing | Self-file option: under $89,000. Full-service option where a volunteer prepares the return: under $69,000. | English. Spanish-language support may be available through the VITA referral path; ask before you start. |
+| [Indiana INfreefile](https://www.in.gov/dor/i-am-a/individual/infreefile/) | Indiana state | Vendor-specific. As of 2026-12-04, the DOR page still listed offers ranging from about $18,100 to $89,000 AGI, with some age, EITC, and active-duty military exceptions. The page did not identify a 2027 season, so treat these as the last published limits and check each vendor's exact rule on the DOR page. | English on the DOR page. Language options vary by vendor; check before you start. |
+| [Purdue Extension VITA (Marion County and statewide sites)](https://extension.purdue.edu/vita/index.html) | Indiana state | For the 2026 season, Marion County used household income of $67,000 or less, or a disability, or limited English. Other Indiana counties and sites may use different limits, and the 2027 figure must be checked when appointments open. | English. Ask the specific site about Spanish or other language support before booking. |
+| [CoAction VITA (Northwest Indiana)](https://coaction.care/tax/) | Indiana state | For the 2026 season, household income of $68,675 or less. Seniors, people with disabilities, and limited-English speakers are also served. Verify the 2027 limit with CoAction. | English. Ask about interpreter or bilingual volunteer availability when you call. |
+| [United Way of South Central Indiana Free Community Tax Service](https://www.unitedwaysci.org/FreeTaxes) | Indiana state | VITA guidelines apply; the local page asks filers to call to confirm eligibility. The IRS general VITA guideline is about $70,244 or less, but local sites set their own limits. Verify the current season before booking. | English. Ask about interpreter support when you call. |
+| [MyFreeTaxes by United Way](https://myfreetaxes.com/) | DIY self-filing | 2026 season: self-file option under $89,000; full-service option where a volunteer prepares the return under $69,000. Check the site for the current season's limits. | English. Spanish-language support may be available through the VITA referral path; ask before you start. |
 | [Cash App Taxes](https://cash.app/taxes) | DIY self-filing | No income limit. Free federal and one state return. | English. In-app language options vary; check before you start. |
 | [Indiana Legal Services Low Income Taxpayer Clinic](https://www.indianalegalservices.org/litc/) | Tax problem help | Generally at or below 250% of the federal poverty guidelines. Other eligibility rules may apply. | English; Spanish and other languages through interpreter services. |
 
@@ -31,10 +33,10 @@ This is an independent educational directory, not tax advice and not an IRS publ
 
 - **Type:** Federal self-filing
 - **Cost:** Free
-- **Best for:** People who want guided tax software and have an adjusted gross income of $89,000 or less.
+- **Best for:** People who want guided tax software and meet the current season's AGI limit: $89,000 for the 2026 season, with $95,000 now posted for the upcoming season.
 - **Official page:** https://www.irs.gov/freefile
-- **Income limit:** Guided software: adjusted gross income (AGI) of $89,000 or less in 2025 for the 2026 filing season. Free File Fillable Forms have no income limit.
-- **Eligibility:** U.S. taxpayers who start at IRS.gov/freefile. Each private partner sets its own rules, which can include age, state residency, military status, or a lower income cap. At least one partner must serve filers under the overall $89,000 cap.
+- **Income limit:** 2026 season: adjusted gross income (AGI) of $89,000 or less in 2025. The IRS Free File page now posts $95,000 for guided software, but as of 2026-12-04 it does not say which tax year that figure covers. The program is closed until January 2027; verify the 2027 limit when it opens. Free File Fillable Forms has no income limit.
+- **Eligibility:** U.S. taxpayers who start at IRS.gov/freefile. Each private partner sets its own rules, which can include age, state residency, military status, or a lower income cap. At least one partner must serve filers under the overall program cap.
 - **Languages:** English. Some partners offer Spanish; ezTaxReturn.com was listed for English and Spanish in 2026. Language options vary by partner.
 - **What to bring or have ready:**
   - Prior-year federal tax return, so you can copy last year's AGI or self-select a filing PIN
@@ -44,7 +46,7 @@ This is an independent educational directory, not tax advice and not an IRS publ
   - Child-care provider name, address, amount paid, and tax ID number
   - Bank routing and account numbers for direct deposit, or a voided check
   - Identity Protection PIN (IP PIN) if the IRS issued one to you
-- **Notes:** The IRS does not endorse any partner. If a site asks for a credit card before you can file, you are probably not on the free offer. Start at IRS.gov/freefile every year, because partner rules and links change.
+- **Notes:** The program is closed for the 2026 season and reopens in January 2027. The IRS does not endorse any partner. If a site asks for a credit card before you can file, you are probably not on the free offer. Start at IRS.gov/freefile every year, because partner rules and links change.
 - **Last verified:** 2026-12-04
 
 ---
@@ -142,7 +144,7 @@ This is an independent educational directory, not tax advice and not an IRS publ
   - Records of federal and state income tax paid
   - Checking or savings account information for direct deposit or direct debit
   - IP PIN letter and any recent IRS or state correspondence
-- **Notes:** Options vary by location: in-person, drop-off, remote document upload, online coaching, facilitated self-assistance, or self-preparation. The locator is busiest in February and March.
+- **Notes:** AARP says Tax-Aide service generally runs February 1 to April 15; confirm the 2027 dates with the locator. Options vary by location: in-person, drop-off, remote document upload, online coaching, facilitated self-assistance, or self-preparation. The locator is busiest in February and March.
 - **Last verified:** 2026-12-04
 
 ---
@@ -153,7 +155,7 @@ This is an independent educational directory, not tax advice and not an IRS publ
 - **Cost:** Free
 - **Best for:** Indiana residents who want to file both federal and Indiana returns through a free vendor selected by the Indiana Department of Revenue.
 - **Official page:** https://www.in.gov/dor/i-am-a/individual/infreefile/
-- **Income limit:** Vendor-specific. For the 2026 season, listed offers ranged from about $18,100 to $89,000 AGI, with some age, EITC, and active-duty military exceptions. Check each vendor's exact rule on the DOR page.
+- **Income limit:** Vendor-specific. As of 2026-12-04, the DOR page still listed offers ranging from about $18,100 to $89,000 AGI, with some age, EITC, and active-duty military exceptions. The page did not identify a 2027 season, so treat these as the last published limits and check each vendor's exact rule on the DOR page.
 - **Eligibility:** Indiana residents who start at the Indiana DOR INfreefile page and meet the chosen vendor's rules. Store-bought software cannot be used with INfreefile. You may need a new account each year.
 - **Languages:** English on the DOR page. Language options vary by vendor; check before you start.
 - **What to bring or have ready:**
@@ -163,7 +165,7 @@ This is an independent educational directory, not tax advice and not an IRS publ
   - Prior-year Indiana return, if available
   - Records of Indiana estimated tax payments
   - Bank routing and account numbers for direct deposit or direct debit
-- **Notes:** The DOR does not endorse a vendor. You must access the vendor through the DOR page to get the free offer. If your AGI is above a vendor's cap, compare the other vendors on the same page before paying anyone.
+- **Notes:** INfreefile usually opens around the same time as IRS e-file in late January. The DOR does not endorse a vendor. You must access the vendor through the DOR page to get the free offer. If your AGI is above a vendor's cap, compare the other vendors on the same page before paying anyone.
 - **Last verified:** 2026-12-04
 
 ---
@@ -174,7 +176,7 @@ This is an independent educational directory, not tax advice and not an IRS publ
 - **Cost:** Free
 - **Best for:** Indiana residents, especially Marion County households earning $67,000 or less, who want an in-person or drop-off VITA appointment.
 - **Official page:** https://extension.purdue.edu/vita/index.html
-- **Income limit:** Marion County: household income of $67,000 or less, or a disability, or limited English. Other Indiana counties and sites may use different limits; check the site list.
+- **Income limit:** For the 2026 season, Marion County used household income of $67,000 or less, or a disability, or limited English. Other Indiana counties and sites may use different limits, and the 2027 figure must be checked when appointments open.
 - **Eligibility:** Indiana residents with basic returns. Purdue Extension took over administration of the Marion County program, formerly Indy Free Tax Prep, beginning in 2026. Appointments are required at many sites, and some sites are intake-packet pickup and drop-off only.
 - **Languages:** English. Ask the specific site about Spanish or other language support before booking.
 - **What to bring or have ready:**
@@ -198,7 +200,7 @@ This is an independent educational directory, not tax advice and not an IRS publ
 - **Cost:** Free
 - **Best for:** Households in Lake, Porter, LaPorte, Jasper, Newton, Pulaski, or Starke County earning $68,675 or less.
 - **Official page:** https://coaction.care/tax/
-- **Income limit:** Household income of $68,675 or less. Seniors, people with disabilities, and limited-English speakers are also served.
+- **Income limit:** For the 2026 season, household income of $68,675 or less. Seniors, people with disabilities, and limited-English speakers are also served. Verify the 2027 limit with CoAction.
 - **Eligibility:** Residents of the seven northwest Indiana counties listed on the page. Basic W-2, 1099, and simple self-employment returns; federal and Indiana returns. Some complex returns may be out of scope.
 - **Languages:** English. Ask about interpreter or bilingual volunteer availability when you call.
 - **What to bring or have ready:**
@@ -223,7 +225,7 @@ This is an independent educational directory, not tax advice and not an IRS publ
 - **Cost:** Free
 - **Best for:** Residents of Brown, Greene, Lawrence, Monroe, Orange, or Owen County who want free federal and Indiana return help.
 - **Official page:** https://www.unitedwaysci.org/FreeTaxes
-- **Income limit:** VITA guidelines apply; the local page asks filers to call to confirm eligibility. The IRS general VITA guideline is about $70,244 or less, but local sites set their own limits.
+- **Income limit:** VITA guidelines apply; the local page asks filers to call to confirm eligibility. The IRS general VITA guideline is about $70,244 or less, but local sites set their own limits. Verify the current season before booking.
 - **Eligibility:** Residents of the listed south-central Indiana counties. IRS-certified volunteers prepare basic federal and Indiana returns and help claim the Earned Income Tax Credit. Complex returns may be out of scope.
 - **Languages:** English. Ask about interpreter support when you call.
 - **What to bring or have ready:**
@@ -246,7 +248,7 @@ This is an independent educational directory, not tax advice and not an IRS publ
 - **Cost:** Free
 - **Best for:** People who are comfortable filing online and want free federal and state software with optional help.
 - **Official page:** https://myfreetaxes.com/
-- **Income limit:** Self-file option: under $89,000. Full-service option where a volunteer prepares the return: under $69,000.
+- **Income limit:** 2026 season: self-file option under $89,000; full-service option where a volunteer prepares the return under $69,000. Check the site for the current season's limits.
 - **Eligibility:** U.S. filers filing a current-year return. The self-file option covers W-2 income, 1099 and basic self-employment income, dependents, education, home ownership, and common credits. The full-service option is for simpler returns and is powered through VITA.
 - **Languages:** English. Spanish-language support may be available through the VITA referral path; ask before you start.
 - **What to bring or have ready:**
@@ -308,6 +310,7 @@ This is an independent educational directory, not tax advice and not an IRS publ
 - [IRS Free File, explained](docs/federal-free-file.md)
 - [VITA, TCE, and AARP Tax-Aide](docs/vita-and-tax-aide.md)
 - [Indiana free tax help](docs/indiana-free-tax-help.md)
+- [State free-file programs outside Indiana](docs/state-free-file-programs.md)
 - [Documents to bring](docs/document-checklist.md)
 - [Stale-link maintenance](docs/stale-link-maintenance.md)
 

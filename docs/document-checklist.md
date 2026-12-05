@@ -4,6 +4,8 @@ The most common reason a free tax appointment gets rescheduled is not a complica
 
 This guide explains what to gather and how to organize it. The [printable checklist](../checklist.html) is the one-page version you can carry to the appointment. For the full directory of free programs, go back to [the directory](../index.html#directory).
 
+For the 2027 filing season, you are gathering documents for tax year 2026. Label the folder "2026 taxes" so you do not mix it up with the return you filed last year. If you are filing a prior-year return, label that folder with its own tax year.
+
 ## Use the one-folder method
 
 Find a sturdy folder, envelope, or accordion file. Label it with the tax year and your name. Put everything in it as you find it, even if you are not sure you need it. At the appointment, hand the folder to the volunteer and let them sort it.

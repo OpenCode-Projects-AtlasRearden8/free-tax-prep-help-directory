@@ -270,6 +270,20 @@ nav a:hover {
   font-size: 0.86rem;
 }
 
+.season-banner {
+  margin-top: 0.5rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--gold);
+  border-radius: var(--radius);
+  background: var(--paper);
+  box-shadow: 0 6px 18px rgba(30, 42, 38, 0.045);
+}
+
+.season-banner p:last-child {
+  margin-bottom: 0;
+}
+
 .section {
   padding: clamp(2.5rem, 5vw, 4.5rem) 0;
 }

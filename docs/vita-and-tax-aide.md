@@ -6,7 +6,13 @@ They are not the same program, even though they often share sites and volunteers
 
 All three are genuinely free. None of them should ask you to pay a preparation fee, buy a product, or take out a loan. If someone at a site asks for money, stop and report it.
 
-For the full list of programs, go back to [the directory](../index.html#directory). For the documents to bring, use the [printable checklist](../checklist.html).
+For the full list of programs, go back to [the directory](../index.html#directory). For the documents to bring, use the [printable checklist](../checklist.html). If you live outside Indiana, the [state free-file guide](state-free-file-programs.md) explains how to find your state's programs.
+
+## Season status on December 4, 2026
+
+The 2026 filing season has ended. VITA and TCE sites generally reopen in late January or early February and run through April 15. AARP Foundation Tax-Aide says its service generally runs from February 1 to April 15; confirm the 2027 dates with the locator. The IRS guideline for VITA is still about $70,244 or less, but local sites set their own limits and some sites fill up quickly.
+
+That means the practical steps are the same as every year: call the specific site, confirm the current income limit, confirm the site handles your return, and confirm the documents you need. Do not drive to a site based on an old news article or a screenshot.
 
 ## Who VITA serves
 

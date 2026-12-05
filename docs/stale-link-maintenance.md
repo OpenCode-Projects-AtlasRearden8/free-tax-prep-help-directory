@@ -85,7 +85,7 @@ To update an entry:
 2. Find the resource by its `id`.
 3. Change the field that is out of date.
 4. Update `lastVerified` to the date you checked the official source.
-5. If the change affects the overall review, update `meta.lastReviewed` and `meta.reviewNote`.
+5. If the change affects the overall review, update `meta.lastReviewed`, `meta.reviewNote`, and `meta.seasonStatus`.
 6. Run `npm run build`.
 7. Run `npm test`.
 8. Review the generated files in a browser before committing.

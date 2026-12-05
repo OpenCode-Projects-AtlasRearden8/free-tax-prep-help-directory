@@ -2,7 +2,13 @@
 
 Indiana has a state income tax, and most filers also have a county income tax. That means a free federal return is only half the job. The good news is that Indiana has a real free-filing program, several strong VITA networks, and a free legal clinic for tax disputes.
 
-This guide covers the main Indiana options in plain language. For the full national directory, go back to [the directory](../index.html#directory). For the documents to bring, use the [printable checklist](../checklist.html).
+This guide covers the main Indiana options in plain language. For the full national directory, go back to [the directory](../index.html#directory). For the documents to bring, use the [printable checklist](../checklist.html). If you live outside Indiana, the [state free-file guide](state-free-file-programs.md) explains how to find your own state's program.
+
+## Season status on December 4, 2026
+
+The 2026 filing season has ended, and the next Indiana season opens around the same time as IRS e-file in late January 2027. On December 4, 2026, the Indiana Department of Revenue page was still showing its most recent INfreefile offers, so the vendor limits below are the last published figures, not confirmed 2027 rules. Purdue Extension, CoAction, United Way, and AARP sites will publish new appointment details closer to the season.
+
+Use this guide to choose the right door, then verify the current income limit and hours on the official page before you travel.
 
 ## Start with the Indiana Department of Revenue
 
@@ -10,7 +16,7 @@ The Indiana Department of Revenue (DOR) runs **INfreefile**, a free-filing progr
 
 The most important rule: you must start at the [Indiana DOR INfreefile page](https://www.in.gov/dor/i-am-a/individual/infreefile/). If you go directly to a vendor's website, you may see a paid product instead of the free offer. Store-bought software cannot be used with INfreefile, and you may need to create a new account each year.
 
-The income limits are vendor-specific. For the 2026 filing season, the DOR page listed offers ranging from about $18,100 to $89,000 AGI, with some age, Earned Income Tax Credit, and active-duty military exceptions. A few examples from that page:
+The income limits are vendor-specific. On December 4, 2026, the DOR page still listed offers ranging from about $18,100 to $89,000 AGI, with some age, Earned Income Tax Credit, and active-duty military exceptions. The page did not identify a 2027 season, so treat these as the last published limits. A few examples from that page:
 
 - One vendor offered free filing at $19,000 to $89,000 AGI and age 67 or younger, or for filers who qualify for EITC, or for active-duty military with AGI of $84,000 or less.
 - Another offered free filing at $51,000 AGI or less, or for active-duty military who served in 2025 with AGI of $89,000 or less.
@@ -26,7 +32,7 @@ Indiana has several VITA networks. The right one depends on where you live.
 
 Purdue Extension took over administration of the Marion County VITA program, formerly known as Indy Free Tax Prep, beginning in 2026. It also serves other Indiana counties. The program helps Indiana residents complete their returns at no cost.
 
-For Marion County, the published eligibility guideline is household income of $67,000 or less, or a disability, or limited English. Other counties and sites may use different limits. Many sites require an appointment, and some operate as intake-packet pickup and drop-off only.
+For the 2026 season, the published Marion County guideline was household income of $67,000 or less, or a disability, or limited English. Other counties and sites may use different limits, and the 2027 figure must be checked when appointments open. Many sites require an appointment, and some operate as intake-packet pickup and drop-off only.
 
 The [Purdue Extension VITA page](https://extension.purdue.edu/vita/index.html) lists sites, addresses, phone numbers, and the appointment link. The Marion County site list has included:
 
@@ -41,7 +47,7 @@ Site hours and phone numbers change every season. Use the official Purdue page, 
 
 ### CoAction VITA in Northwest Indiana
 
-CoAction offers free tax preparation through the IRS VITA program in Lake, Porter, LaPorte, Jasper, Newton, Pulaski, and Starke counties. The published household income limit is $68,675 or less. Seniors, people with disabilities, and limited-English speakers are also served.
+CoAction offers free tax preparation through the IRS VITA program in Lake, Porter, LaPorte, Jasper, Newton, Pulaski, and Starke counties. The published 2026-season household income limit was $68,675 or less; verify the 2027 limit with CoAction. Seniors, people with disabilities, and limited-English speakers are also served.
 
 CoAction prepares federal and Indiana returns and can help with W-2 income, 1099 income, basic self-employment, the Earned Income Tax Credit, the Child Tax Credit, and retirement income. Its [tax page](https://coaction.care/tax/) lists library and community sites across the region.
 
@@ -59,7 +65,7 @@ Many Indiana libraries, community centers, and neighborhood organizations host V
 
 AARP Foundation Tax-Aide operates sites across Indiana, often in libraries, senior centers, and community buildings. The program focuses on older adults with low to moderate income, but AARP membership is not required, and some sites serve younger filers when capacity allows.
 
-Tax-Aide does not publish a single income limit. Instead, it focuses on the types of returns a site can handle. Use the [AARP Tax-Aide locator](https://taxaide.aarpfoundation.org/) or call 888-227-7669. In Marion County, past site lists have included the MLK Center, Speedway Library, Lawrence Fort Ben Library, and Beech Grove Senior Center, but locations change, so verify before you go.
+Tax-Aide does not publish a single income limit. Instead, it focuses on the types of returns a site can handle. AARP says Tax-Aide service generally runs February 1 to April 15; confirm the 2027 dates with the [AARP Tax-Aide locator](https://taxaide.aarpfoundation.org/) or by calling 888-227-7669. In Marion County, past site lists have included the MLK Center, Speedway Library, Lawrence Fort Ben Library, and Beech Grove Senior Center, but locations change, so verify before you go.
 
 ## Free help with a tax problem
 

@@ -87,6 +87,8 @@ test("resource data is complete, unique, and plausible", async () => {
   const data = JSON.parse(await read("data/resources.json"));
   assert.ok(data.meta.title);
   assert.ok(data.meta.lastReviewed);
+  assert.ok(data.meta.reviewNote);
+  assert.ok(data.meta.seasonStatus);
   assert.ok(data.meta.disclaimer);
   assert.ok(Array.isArray(data.resources));
   assert.ok(data.resources.length >= 10, "expected at least 10 resources");
@@ -181,6 +183,7 @@ test("LICENSE contains the exact required copyright line", async () => {
 test("guides meet the word and local-link requirements", async () => {
   const files = (await readdir(path.join(root, "docs"))).filter((file) => file.endsWith(".md"));
   assert.ok(files.length >= 3, "expected at least three Markdown guides");
+  assert.ok(files.includes("state-free-file-programs.md"), "expected the state free-file guide");
 
   let totalWords = 0;
   for (const file of files) {
@@ -197,14 +200,20 @@ test("guides meet the word and local-link requirements", async () => {
   }
 
   assert.ok(totalWords >= 3000, `guides total ${totalWords} words; need at least 3000`);
+  assert.ok(totalWords >= 8000, `guides total ${totalWords} words; expected the expanded set`);
 });
 
-test("README links resolve locally", async () => {
+test("README links resolve locally and cover every guide", async () => {
   const text = await read("README.md");
   const localLinks = extractMarkdownLinks(text).filter(isLocalTarget);
   assert.ok(localLinks.length >= 5);
   for (const target of localLinks) {
     await assertLocalLink(".", target, "README.md");
+  }
+
+  const guideFiles = (await readdir(path.join(root, "docs"))).filter((file) => file.endsWith(".md"));
+  for (const file of guideFiles) {
+    assert.ok(text.includes(`docs/${file}`), `README.md does not link docs/${file}`);
   }
 });
 
@@ -227,6 +236,13 @@ test("generated HTML contains every resource and the printable checklist", async
   assert.ok(checklistHtml.includes("Asdale Dynamics, LLC"));
   assert.ok(index.includes("Asdale Dynamics, LLC"));
   assert.ok(index.includes("Last reviewed 2026-12-04"));
+  assert.ok(index.includes(data.meta.seasonStatus), "index.html is missing the season status");
+
+  const guideFiles = (await readdir(path.join(root, "docs"))).filter((file) => file.endsWith(".md"));
+  for (const file of guideFiles) {
+    assert.ok(index.includes(`docs/${file}`), `index.html does not link docs/${file}`);
+    assert.ok(resourcesMarkdown.includes(`docs/${file}`), `resources.md does not link docs/${file}`);
+  }
 });
 
 test("generated HTML and CSS/JS local references resolve", async () => {
@@ -279,7 +295,7 @@ test("content contains no unfinished markers or filler", async () => {
   }
 });
 
-test("no workflow files, remotes, or obvious secrets are present", async () => {
+test("no workflow files or obvious secrets are present", async () => {
   assert.equal(await exists(".github/workflows"), false, "workflow files are out of scope");
 
   const candidates = [
